@@ -1,64 +1,45 @@
 ---
 title: "Multi-Humanoid Collaborative Carrying"
-title_zh: "多人形机器人协作搬运"
-excerpt: "Humanoid object interaction and coordination for multiple humanoid robots carrying shared payloads."
-excerpt_zh: "面向多人形机器人协作搬运的人形机器人与物体交互研究。"
+title_zh: "多台人形机器人协作搬运"
+excerpt: "At AGIbot, I trained a shared policy that lets teams of two, three, or four Lingxi X2 humanoids lift and carry a table together."
+excerpt_zh: "在智元机器人实习期间，我训练了一套共享策略，让两台、三台或四台灵犀 X2 协作抬起并搬运圆桌。"
 collection: portfolio
 permalink: /portfolio/humanoid-collaborative-carrying/
+redirect_from:
+  - /portfolio/humanoid-object-interaction/
 header:
-  teaser: agibotdemo_2robot.jpg
+  teaser: collaborative-carrying.jpg
 ---
 
-## <span class="lang-en">Framework</span><span class="lang-zh">总体框架</span>
+{% include base_path %}
 
-<img src="{{ base_path }}/images/co-carry/framework.png" alt="Project framework" style="width:100%;height:auto;margin:1em 0;" />
+<p><span class="lang-en">AGIbot · X-Lab · 2026</span><span class="lang-zh">智元机器人 · X-Lab · 2026 年</span></p>
 
-
-<video width="100%" controls playsinline preload="metadata" poster="{{ base_path }}/images/agibotdemo_2robot.jpg" style="max-width:720px;border-radius:6px;margin:1em 0;">
-  <source src="{{ base_path }}/files/agibotdemo_2robot.mp4" type="video/mp4">
-  Your browser does not support the video tag.
+<video width="960" height="540" controls playsinline preload="metadata" poster="{{ base_path }}/images/collaborative-carrying.jpg" aria-label="Lingxi X2 robots carrying a table" style="display:block;width:100%;height:auto;border-radius:8px;">
+  <source src="{{ base_path }}/files/collaborative-carrying.mp4" type="video/mp4">
+  <a href="{{ base_path }}/files/collaborative-carrying.mp4">MP4</a>
 </video>
-*<span class="lang-en">Real-robot demonstration of two humanoid robots interacting with a shared object.</span><span class="lang-zh">两个人形机器人与共享物体交互的实机演示。</span>*
 
-## <span class="lang-en">TeamHOI Simulation Reference</span><span class="lang-zh">TeamHOI 仿真参考</span>
-
-<img src="{{ base_path }}/images/co-carry/teamhoi_inference_c.gif" alt="TeamHOI simulation results" style="width:100%;max-width:720px;border-radius:6px;margin:1em 0;" />
-*<span class="lang-en">Simulation results from the [TeamHOI](https://github.com/sail-sg/TeamHOI) project (Lionar & Lee, CVPR 2026), which inspires this work.</span><span class="lang-zh">启发本工作的 [TeamHOI](https://github.com/sail-sg/TeamHOI) 项目仿真结果（Lionar & Lee, CVPR 2026）。</span>*
+<p><span class="lang-en">Three robots at 0:00 · Four at 0:11 · Two at 0:20</span><span class="lang-zh">00:00 三机搬运　00:11 四机搬运　00:20 双机搬运</span></p>
 
 <div class="lang-en" markdown="1">
+Each Lingxi X2 runs the same Transformer policy. The robots approach the table from different directions, take their places around the edge, lift it together, and carry it to the target.
 
-## Overview
+I built the simulation pipeline in MuJoCo Lab, designed the rewards, and trained the policy with PPO. I then tested it across simulators and deployed it on the robots using motion capture.
 
-This ongoing project studies **humanoid object interaction across multiple humanoid robots** to collaboratively transport shared payloads. The work is inspired by [TeamHOI](https://github.com/sail-sg/TeamHOI) (CVPR 2026), which learns a single unified policy for cooperative human-object interaction across arbitrary team sizes.
-
-Building on this line of work, we are currently **deploying the algorithm on real humanoid robots** — pushing coordinated multi-humanoid carrying from simulation toward robust real-world performance.
-
-## Current Status
-
-* Inspired by TeamHOI's simulation framework for multi-humanoid collaboration
-* **Real-robot deployment of the algorithm is in progress**
-
-## Reference
-
-* Lionar, S., & Lee, G. H., *TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size*, CVPR 2026. [Project page](https://github.com/sail-sg/TeamHOI) · [arXiv:2603.07988](https://arxiv.org/abs/2603.07988)
-
+**Paper coming soon.**
 </div>
 
 <div class="lang-zh" markdown="1">
+每台灵犀 X2 都运行同一套 Transformer 策略。机器人从不同方向靠近圆桌，沿桌边站好后一起抬起桌子，搬到目标位置。
 
-## 概述
+我搭建了 MuJoCo Lab 仿真环境，设计奖励函数，用 PPO 训练共享策略。完成跨仿真器测试后，我借助动捕系统将策略部署到真机上。
 
-本项目正在进行中，研究**多人形机器人协作搬运**中的人形机器人与物体交互方法。工作受到 [TeamHOI](https://github.com/sail-sg/TeamHOI)（CVPR 2026）启发——该项目用单一统一策略实现了任意团队规模下的协作人-物交互。
-
-在此基础上，我们目前正在将该算法**部署到真实人形机器人**上，推动多人形协作搬运从仿真走向鲁棒的实机表现。
-
-## 当前进展
-
-* 受 TeamHOI 多人形协作仿真框架启发
-* **该算法的实机部署工作正在进行中**
-
-## 参考
-
-* Lionar, S., & Lee, G. H., *TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size*, CVPR 2026. [项目主页](https://github.com/sail-sg/TeamHOI) · [arXiv:2603.07988](https://arxiv.org/abs/2603.07988)
-
+**论文即将发布。**
 </div>
+
+## <span class="lang-en">Training and Deployment</span><span class="lang-zh">训练与实机部署</span>
+
+[![Training and deployment framework]({{ base_path }}/images/co-carry/framework.png)]({{ base_path }}/images/co-carry/framework.png)
+
+<span class="lang-en">Related work</span><span class="lang-zh">相关工作</span> · [TeamHOI](https://github.com/sail-sg/TeamHOI) (Lionar & Lee, CVPR 2026)

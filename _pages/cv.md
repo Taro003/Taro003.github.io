@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+title_zh: "简历"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -22,8 +23,8 @@ redirect_from:
 
 ## Education
 
-* **M.S.** in Mechanical Engineering, Shanghai Jiao Tong University (SJTU), School of Mechanical Engineering · Sep 2024 – Mar 2027 (expected)
-  * Advisor: Prof. Xiao Li · Research: legged-robot **reinforcement learning**, **morphology–control co-design**, **humanoid object interaction**, real-robot deployment
+* **M.S.** in Mechanical Engineering, Shanghai Jiao Tong University (SJTU), School of Mechanical Engineering, Robotics Institute · Sep 2024 – Jun 2027 (expected)
+  * Advisor: Prof. Xiao Li · Research: legged-robot **reinforcement learning**, **morphology–control co-design**, **human–object interaction**, robot perception and locomotion control, real-robot deployment
   * **GPA 3.79 / 4.0** · Rank **26 / 274**
 * **B.E.** in Mechanical Engineering, Shanghai Jiao Tong University (SJTU) · Sep 2020 – Jul 2024
 
@@ -46,21 +47,19 @@ redirect_from:
 
 ## Ongoing Works
 
-**Multi-Humanoid Collaborative Carrying** — Humanoid object interaction · 2026 – present — [project page]({{ base_path }}/portfolio/humanoid-collaborative-carrying/)
-
-* Humanoid object interaction and coordinated carrying across multiple humanoid robots.
-
 **Scene-Reconstruction-Based Morphology–Locomotion Co-Design** — Co-design perceptive locomotion · 2026 – present — [project page]({{ base_path }}/portfolio/codesign-perceptive-locomotion/)
 
 * Co-optimizing robot morphology and locomotion policy using reconstructed scene representations.
 
 ## Internship Experience
 
-**Humanoid Object Interaction Intern** — [AGIbot 智元机器人](https://www.agibot.com/) (Jun 2026 – present)
+**Motion Intelligence Intern, X-Lab** — [AGIbot 智元机器人](https://www.agibot.com/) (Jun 2026 – present)
 
-* Working on humanoid object interaction, including multi-humanoid collaborative carrying.
+* [**Lingxi X2 multi-humanoid collaborative loco-manipulation**]({{ base_path }}/portfolio/humanoid-collaborative-carrying/) — Trained a Transformer policy with PPO and deployed it on teams of two, three, and four humanoids to carry a table. Independently built the MuJoCo Lab pipeline from initial research through hardware deployment, designed simulation rewards, and completed sim-to-sim and motion-capture-based sim-to-real transfer.
+* **Curriculum learning for custom motions with BeyondMimic** — Improved tracking of demanding motions such as push-ups using curriculum learning instead of directly accelerating the reference clip. Augmented a single push-up sequence to train a policy that supports variable speeds and repetition counts within the trained range.
+* [**3D navigation and obstacle avoidance**]({{ base_path }}/portfolio/obstacle-navigation/) — Designed the high-level planner and operator interface. Built offline 3D maps from LiDAR scans and used the elevation map and estimated robot pose to supply real-time goals to the low-level obstacle traversal policy. [Bilibili demo](https://www.bilibili.com/video/BV1BjyAzNEfU/)
 
-**Robotics Perception Intern** — [Viwistar (慧智星晨)](https://www.viwistar.com/) (Jun 2025 – Aug 2025) — [project page]({{ base_path }}/portfolio/ros2-vlm-inference/)
+**Robotics Perception Intern** — [Viwistar (慧智星辰)](https://www.viwistar.com/) (Jun 2025 – Aug 2025) — [project page]({{ base_path }}/portfolio/ros2-vlm-inference/)
 
 * **Goal:** Near–real-time scene understanding for laboratory automation (e.g., test-tube state recognition) to support downstream robotic manipulation.
 * **Approach:** End-to-end pipeline—RGB-D **data collection & annotation**, **LoRA** fine-tuning of **Qwen2.5-VL** via [**Qwen2-VL-Finetune**](https://github.com/2U1/Qwen2-VL-Finetune), and **ROS2** service-node deployment with trigger-based inference.
@@ -83,8 +82,8 @@ redirect_from:
 
 * **Programming & tools:** **Python**, **C++**, **Linux (Ubuntu)**, **MATLAB**, **Git**, **Docker**
 * **Simulation & learning-based control:** **Isaac Lab / Isaac Sim**, **Legged Gym**, **MuJoCo**, **PPO**, **CMA-ES**, **sim-to-real**; familiar with **Extreme-Parkour**, **PIE** and related legged-RL frameworks
-* **Robot systems & deployment:** **ROS2**, legged-robot control, Linux-based real-robot integration, experiment and **data-collection** workflows
-* **Perception & data:** **RGB-D** cameras (**Intel RealSense**, **Livox Mid-360**), **VLM** adaptation (**LoRA**), dataset collection and annotation
+* **Robot systems & deployment:** **ROS2**, legged-robot control, **Unitree Go2** and **Lingxi X2** sim-to-real deployment, experiment and **data-collection** workflows
+* **Perception & data:** **Intel RealSense** RGB-D cameras, **Livox Mid-360** LiDAR, **VLM** adaptation (**LoRA**), dataset collection and annotation
 * **Mechanical & embedded hardware:** **SolidWorks** CAD, parametric mechanism design, **STM32** embedded development, sensor integration
 
 </div>
@@ -93,8 +92,8 @@ redirect_from:
 
 ## 教育经历
 
-* **硕士**，机械工程，上海交通大学机械与动力工程学院 · 2024 年 09 月 – 2027 年 03 月（预计）
-  * 导师：李潇教授 · 研究方向：足式机器人**强化学习**、**形态–控制协同设计**、**人形机器人与物体交互**、实机部署
+* **硕士**，机械工程，上海交通大学机械与动力工程学院机器人研究所 · 2024 年 09 月 – 2027 年 06 月（预计）
+  * 导师：李潇教授 · 研究方向：足式机器人**强化学习**、**形态–控制协同设计**、**人与物体交互（Human–Object Interaction）**、机器人感知与运动控制、实机部署
   * **GPA 3.79 / 4.0** · 专业排名 **26 / 274**
 * **学士**，机械工程，上海交通大学 · 2020 年 09 月 – 2024 年 07 月
 
@@ -117,21 +116,19 @@ redirect_from:
 
 ## 正在进行的工作
 
-**多人形机器人协作搬运** — 人形机器人与物体交互 · 2026 至今 — [项目详情]({{ base_path }}/portfolio/humanoid-collaborative-carrying/)
-
-* 研究多个人形机器人与物体交互及协作搬运。
-
 **基于场景重建的机器人形态–运动协同设计** — 协同设计感知运动 · 2026 至今 — [项目详情]({{ base_path }}/portfolio/codesign-perceptive-locomotion/)
 
 * 基于场景重建信息，联合优化机器人形态与运动策略。
 
 ## 实习经历
 
-**人形机器人与物体交互实习生** — [AGIbot 智元机器人](https://www.agibot.com/)（2026 年 6 月至今）
+**X-Lab 运动智能实习生** — [AGIbot 智元机器人](https://www.agibot.com/)（2026 年 6 月至今）
 
-* 从事人形机器人与物体交互研究，包括多人形机器人协作搬运。
+* [**灵犀 X2 多人形机器人协作移动操作**]({{ base_path }}/portfolio/humanoid-collaborative-carrying/) — 采用 PPO 训练多人形机器人共享的 Transformer 策略，让两台、三台或四台机器人自主编队并协作搬运圆桌。独立完成从前期调研到真机部署的工作，搭建 MuJoCo Lab 仿真管线，设计奖励函数，完成 sim-to-sim 迁移，并借助动捕系统实现 sim-to-real。
+* **基于 BeyondMimic 的课程学习与自定义动作编排** — 针对直接跟踪加速参考动作时俯卧撑下探不足的问题，对一段俯卧撑数据进行增强，并用课程学习训练策略。机器人可在训练覆盖的范围内按指定速度和次数完成俯卧撑。
+* [**基于高程图的三维避障导航**]({{ base_path }}/portfolio/obstacle-navigation/) — 负责高层规划、建图和操作终端设计。使用外置激光雷达离线建图，结合高程图和实时位姿，为底层越障策略更新导航目标。[B 站实机演示](https://www.bilibili.com/video/BV1BjyAzNEfU/)
 
-**机器人感知实习生** — [Viwistar 慧智星晨](https://www.viwistar.com/)（2025 年 6 月 – 2025 年 8 月）— [项目详情]({{ base_path }}/portfolio/ros2-vlm-inference/)
+**机器人感知实习生** — [Viwistar 慧智星辰](https://www.viwistar.com/)（2025 年 6 月 – 2025 年 8 月）— [项目详情]({{ base_path }}/portfolio/ros2-vlm-inference/)
 
 * **目标：** 面向实验室自动化机械臂场景，识别试管状态等任务相关异常，为下游流程提供感知判断。
 * **方法：** 端到端流程——**RGB-D** 图像采集与标注、基于 [**Qwen2-VL-Finetune**](https://github.com/2U1/Qwen2-VL-Finetune) 对 **Qwen2.5-VL** 进行 **LoRA** 微调、封装为 **ROS2** 触发式推理服务节点。
@@ -154,7 +151,7 @@ redirect_from:
 
 * **编程与工具：** **Python**、**C++**、**Linux（Ubuntu）**、**MATLAB**、**Git**、**Docker**
 * **仿真与学习控制：** **Isaac Lab / Isaac Sim**、**Legged Gym**、**MuJoCo**、**PPO**、**CMA-ES**、**sim-to-real**；了解 **Extreme-Parkour**、**PIE** 等足式强化学习框架
-* **机器人系统与部署：** **ROS2**、腿足机器人控制、Linux 实机集成、实验与**数据采集**流程
+* **机器人系统与部署：** **ROS2**、腿足机器人控制、**Unitree Go2** 与 **灵犀 X2** 实机部署、实验与**数据采集**流程
 * **感知与数据：** **RGB-D** 相机（**Intel RealSense**、**Livox Mid-360**）、**VLM** 适配（**LoRA**）、数据集采集与标注
 * **机械与嵌入式：** **SolidWorks** CAD、参数化机构设计、**STM32** 嵌入式开发、传感器集成
 

@@ -27,6 +27,16 @@ html:not([data-lang]) .lang-zh { display: none; }
 }
 
 /* ── Experience / project cards ── */
+@media (max-width: 600px) {
+  .project-list .archive__item-teaser {
+    float: none !important;
+    max-width: 100% !important;
+    margin: 0 0 0.6em !important;
+  }
+  .project-list .archive__item-teaser img { width: 100%; }
+  .project-list .archive__item-title { margin-top: 0; }
+  .project-list .list__item { margin-bottom: 1.5em; }
+}
 .exp-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));

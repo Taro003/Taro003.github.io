@@ -1,22 +1,27 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Projects"
+title_zh: "项目经历"
 permalink: /portfolio/
 author_profile: true
+featured:
+  - /portfolio/humanoid-collaborative-carrying/
+  - /portfolio/obstacle-navigation/
+  - /portfolio/humanoid-motion-training/
+  - /portfolio/ros2-vlm-inference/
 ---
 
 {% include base_path %}
 
-
-{% for post in site.portfolio %}
-  {% if post.permalink == "/portfolio/ros2-vlm-inference/" %}
-    {% include archive-single.html %}
-  {% endif %}
+<div class="project-list">
+{% for path in page.featured %}
+  {% assign post = site.portfolio | where: "permalink", path | first %}
+  {% if post %}{% include archive-single.html %}{% endif %}
 {% endfor %}
 
 {% for post in site.portfolio %}
-  {% unless post.permalink == "/portfolio/ros2-vlm-inference/" %}
+  {% unless page.featured contains post.permalink %}
     {% include archive-single.html %}
   {% endunless %}
 {% endfor %}
-
+</div>

@@ -4,7 +4,7 @@
     "email": "sichiYan@sjtu.edu.cn",
     "phone": "",
     "website": "https://Taro003.github.io",
-    "summary": "M.S. candidate in Mechanical Engineering at Shanghai Jiao Tong University (SJTU). Research: legged-robot reinforcement learning, morphology–control co-design, and real-robot deployment. GPA 3.79/4.0 (rank 26/274). Seeking RA positions and PhD programs in robotics.",
+    "summary": "M.S. candidate in Mechanical Engineering at Shanghai Jiao Tong University (SJTU). Research: legged-robot reinforcement learning, morphology–control co-design, robot perception and locomotion control, human–object interaction, and real-robot deployment. GPA 3.79/4.0 (rank 26/274). I welcome research and engineering collaborations on real-robot deployment.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -23,21 +23,27 @@
   "work": [
     {
       "company": "AGIbot",
-      "position": "Humanoid Object Interaction Intern",
+      "position": "Motion Intelligence Intern, X-Lab",
       "website": "https://www.agibot.com/",
-      "startDate": "2026-06-15",
+      "demos": [
+        { "title": "Collaborative carrying", "url": "/portfolio/humanoid-collaborative-carrying/" },
+        { "title": "Navigation on Bilibili", "url": "https://www.bilibili.com/video/BV1BjyAzNEfU/" }
+      ],
+      "startDate": "2026-06",
       "endDate": "Present",
-      "summary": "Working on humanoid object interaction.",
+      "summary": "Worked on collaborative humanoid loco-manipulation, curriculum-based motion tracking, and 3D obstacle navigation.",
       "highlights": [
-        "Humanoid object interaction."
+        "Lingxi X2 multi-humanoid collaborative loco-manipulation. Trained a Transformer policy with PPO and deployed it on teams of two, three, and four humanoids to carry a table. Independently built the MuJoCo Lab pipeline from initial research through hardware deployment, designed simulation rewards, and completed sim-to-sim and motion-capture-based sim-to-real transfer.",
+        "Curriculum learning for custom motions with BeyondMimic. Improved tracking of demanding motions such as push-ups using curriculum learning instead of directly accelerating the reference clip. Augmented a single push-up sequence to train a policy that supports variable speeds and repetition counts within the trained range.",
+        "3D navigation and obstacle avoidance. Designed the high-level planner and operator interface. Built offline 3D maps from LiDAR scans and used the elevation map and estimated robot pose to supply real-time goals to the low-level obstacle traversal policy."
       ]
     },
     {
-      "company": "Research Internship",
+      "company": "Viwistar",
       "position": "Robotics Perception Intern",
       "website": "https://www.viwistar.com/",
-      "startDate": "2024",
-      "endDate": "2025",
+      "startDate": "2025-06",
+      "endDate": "2025-08",
       "summary": "Developed an end-to-end ROS2-based inference pipeline integrating a LoRA-adapted vision–language model with RGB-D sensing for near–real-time robotic scene understanding.",
       "highlights": [
         "End-to-end pipeline: RGB-D data collection, LoRA fine-tuning of Qwen2.5-VL via Qwen2-VL-Finetune, and ROS2 service-node deployment.",
@@ -52,7 +58,7 @@
       "area": "Mechanical Engineering",
       "studyType": "M.S.",
       "startDate": "2024-09",
-      "endDate": "2027-03",
+      "endDate": "2027-06",
       "gpa": "3.79/4.0 (26/274)",
       "courses": [
         "Robot Locomotion",
@@ -65,8 +71,8 @@
       "institution": "Shanghai Jiao Tong University (SJTU)",
       "area": "Mechanical Engineering",
       "studyType": "B.E.",
-      "startDate": "2020",
-      "endDate": "2024",
+      "startDate": "2020-09",
+      "endDate": "2024-07",
       "gpa": null,
       "courses": []
     }
@@ -75,27 +81,63 @@
     {
       "name": "Programming & Tools",
       "level": "",
-      "keywords": ["Python", "C++", "Linux (Ubuntu)", "MATLAB", "Git", "Docker"]
+      "keywords": [
+        "Python",
+        "C++",
+        "Linux (Ubuntu)",
+        "MATLAB",
+        "Git",
+        "Docker"
+      ]
     },
     {
       "name": "Simulation & Reinforcement Learning",
       "level": "",
-      "keywords": ["Isaac Lab / Isaac Sim", "Legged Gym", "MuJoCo", "PPO", "CMA-ES", "Sim-to-real", "Extreme-Parkour", "PIE"]
+      "keywords": [
+        "Isaac Lab / Isaac Sim",
+        "Legged Gym",
+        "MuJoCo",
+        "PPO",
+        "CMA-ES",
+        "Sim-to-real",
+        "Extreme-Parkour",
+        "PIE"
+      ]
     },
     {
       "name": "Robotics Systems",
       "level": "",
-      "keywords": ["ROS2", "Legged robot control", "Real-robot deployment", "Data collection", "Unitree Go2"]
+      "keywords": [
+        "ROS2",
+        "Legged robot control",
+        "Real-robot deployment",
+        "Data collection",
+        "Unitree Go2",
+        "Lingxi X2"
+      ]
     },
     {
       "name": "Perception & Data",
       "level": "",
-      "keywords": ["Intel RealSense", "Livox Mid-360", "VLM", "LoRA", "Qwen2-VL-Finetune", "Dataset collection & annotation"]
+      "keywords": [
+        "Intel RealSense",
+        "Livox Mid-360",
+        "VLM",
+        "LoRA",
+        "Qwen2-VL-Finetune",
+        "Dataset collection & annotation"
+      ]
     },
     {
       "name": "Mechanical & Embedded",
       "level": "",
-      "keywords": ["SolidWorks", "STM32", "ANSYS", "CAD", "Sensor integration"]
+      "keywords": [
+        "SolidWorks",
+        "STM32",
+        "ANSYS",
+        "CAD",
+        "Sensor integration"
+      ]
     }
   ],
   "languages": [
@@ -111,15 +153,27 @@
   "interests": [
     {
       "name": "Robot Locomotion",
-      "keywords": ["Legged robots", "Terrain adaptation", "RL-based control"]
+      "keywords": [
+        "Legged robots",
+        "Terrain adaptation",
+        "RL-based control"
+      ]
     },
     {
       "name": "Morphology–Control Co-design",
-      "keywords": ["Evolutionary search", "Hardware–software co-optimization", "Adaptive morphology"]
+      "keywords": [
+        "Evolutionary search",
+        "Hardware–software co-optimization",
+        "Adaptive morphology"
+      ]
     },
     {
       "name": "Robot Perception",
-      "keywords": ["Vision-language models", "Sensor data collection", "Autonomous navigation"]
+      "keywords": [
+        "Vision-language models",
+        "Sensor data collection",
+        "Autonomous navigation"
+      ]
     }
   ],
   "references": [],
@@ -145,7 +199,7 @@
     {
       "name": "ROS2 VLM Inference",
       "category": "portfolio",
-      "date": "2024",
+      "date": "2025",
       "url": "https://Taro003.github.io/portfolio/ros2-vlm-inference/",
       "description": "End-to-end pipeline for robotic scene understanding using a LoRA-adapted vision–language model in a ROS2 service node with RGB-D sensing, for laboratory automation.<br/>"
     }

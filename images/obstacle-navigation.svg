@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a planned route across an elevation map</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10273a"/><stop offset="1" stop-color="#1b4453"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40V0H40" fill="none" stroke="#88d2db" stroke-opacity=".25" stroke-width="1.6"/>
+    </pattern>
+    <g id="block" stroke="#84c4d1" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M0 0l140 42v60L0 60z" fill="#31546c"/>
+      <path d="M140 42l94-48v60l-94 48z" fill="#204055"/>
+      <path d="M0 0l94-48 140 42-94 48z" fill="#57859a"/>
+      <path d="M35 10l94-48M70 21l94-48m-59 59 94-48M31-16l140 42M63-32l140 42" opacity=".6"/>
+    </g>
+    <path id="route" d="M100 321L231 252Q253 240 282 249L389 281Q421 291 450 274L491 251Q515 238 506 208L501 192Q494 169 524 153L673 79"/>
+  </defs>
+  <path fill="url(#bg)" d="M0 0H800V450H0z"/>
+  <g transform="matrix(1 .3 -1 .5 390 0)">
+    <path fill="url(#grid)" d="M-700-700H1400V1400H-700z"/>
+  </g>
+  <use href="#block" x="5" y="103"/>
+  <use href="#block" x="234" y="143"/>
+  <use href="#block" x="545" y="208"/>
+  <use href="#block" x="211" y="372"/>
+  <use href="#route" fill="none" stroke="#50f2cf" stroke-opacity=".18" stroke-width="25" stroke-linecap="round"/>
+  <use href="#route" fill="none" stroke="#59edd7" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#123349" stroke="#b7fff4" stroke-width="5">
+    <circle cx="100" cy="321" r="13"/><circle cx="255" cy="245" r="7"/><circle cx="423" cy="285" r="7"/><circle cx="503" cy="199" r="7"/>
+  </g>
+  <path fill="#fff" d="M321 247l36 23-43 2 11-10z"/>
+  <circle cx="673" cy="79" r="33" fill="#ffca71" opacity=".16"/>
+  <circle cx="673" cy="79" r="18" fill="#ffca71" stroke="#ffedbe" stroke-width="5"/>
+</svg>

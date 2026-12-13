@@ -119,6 +119,9 @@
             {% endfor %}
           </ul>
           {% endif %}
+          {% if work.demos %}
+          <p>Videos · {% for demo in work.demos %}<a href="{{ demo.url | absolute_url }}">{{ demo.title }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+          {% endif %}
         </div>
       </li>
       {% endfor %}

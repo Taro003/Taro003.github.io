@@ -13,7 +13,7 @@ redirect_from:
 <div class="lang-en" markdown="1">
 I am a third-year Master's student at the **School of Mechanical Engineering, Shanghai Jiao Tong University (SJTU)**, advised by [Prof. Xiao Li](https://scholar.google.com/citations?user=dGZ3vH8AAAAJ&hl=en), [LXLab](https://space.bilibili.com/42031470). I received my B.E. in Mechanical Engineering from Shanghai Jiao Tong University in 2024.
 
-My research is rooted in **legged-robot locomotion** — teaching robots to move robustly in the real world through reinforcement learning — and extends to **humanoid object interaction**, which studies how humanoid robots interact with objects, including collaborative carrying. Along the way I also work on **morphology–control co-design**, using it as a tool to push locomotion performance further. I have hands-on experience with robot hardware, perceptive planning, real-robot deployment, and data collection.
+I study how legged robots can move over uneven terrain and how humanoids can carry objects together. At AGIbot, I trained a shared control policy for teams of two to four humanoids. I also worked on high-level planning, mapping, and operator interface design for robot navigation.
 </div>
 
 <div class="lang-en intro-grid">
@@ -27,22 +27,14 @@ My research is rooted in **legged-robot locomotion** — teaching robots to move
   </div>
   <div class="intro-card">
     <div class="intro-card-title">Morphology–Control Co-Design</div>
-    <div class="intro-card-desc">Jointly optimizing hardware and control as a tool to push locomotion further.</div>
+    <div class="intro-card-desc">Optimizing leg geometry and control policies together for uneven terrain.</div>
   </div>
-</div>
-
-<div class="lang-en vision-block" markdown="1">
-**Long-term goal:** build legged and humanoid robots that move and act robustly in the physical world — machines that walk, climb, carry, and work alongside people in unstructured environments. This vision grows from my locomotion and co-design research into my current focus on humanoid object interaction, with an emphasis on robots interacting with objects and carrying shared payloads.
-</div>
-
-<div class="lang-en" markdown="1">
-I am actively seeking **Research Assistant / Intern** positions and plan to apply for **PhD programs in robotics**. I am eager to contribute to labs working on legged-robot locomotion, humanoid object interaction, and hardware–algorithm co-design.
 </div>
 
 <div class="lang-zh" markdown="1">
 我是鄢思迟，**上海交通大学机械与动力工程学院**硕士三年级在读，导师为[李潇](https://me.sjtu.edu.cn/teacher_directory1/lixiao.html)，所属实验室：[LXLab](https://space.bilibili.com/42031470)。2024 年本科毕业于上交大机械工程专业。
 
-我的研究以**腿足机器人运动控制**为根基——通过强化学习让机器人在真实世界中鲁棒运动——并延伸到**人形机器人与物体交互**，研究人形机器人与物体的交互，包括协作搬运。在此过程中，我也以**形态–控制协同设计**为工具，进一步突破运动性能的边界。我具备机器人硬件、感知规划、实机部署与数据采集的经验。
+我研究足式机器人如何适应复杂地形，以及多台人形机器人如何协作搬运。在智元机器人实习期间，我训练了一套共享控制策略，让两至四台人形机器人协作搬运桌子。我也参与了机器人导航项目，负责高层规划、建图和操作终端设计。
 </div>
 
 <div class="lang-zh intro-grid">
@@ -56,16 +48,8 @@ I am actively seeking **Research Assistant / Intern** positions and plan to appl
   </div>
   <div class="intro-card">
     <div class="intro-card-title">形态–控制协同设计</div>
-    <div class="intro-card-desc">联合优化硬件与控制策略，作为突破运动性能的工具。</div>
+    <div class="intro-card-desc">联合优化机器人的腿部结构和控制策略，提升复杂地形上的通行能力。</div>
   </div>
-</div>
-
-<div class="lang-zh vision-block" markdown="1">
-**长期目标：** 构建能在物理世界中鲁棒移动与行动的腿足及人形机器人——让机器人能够在非结构化环境中行走、翻越、搬运、与人协作。这一愿景从我过去的运动控制与协同设计研究出发，延伸到我当前聚焦的人形机器人与物体交互——研究机器人与物体的交互及协作搬运。
-</div>
-
-<div class="lang-zh" markdown="1">
-目前积极寻找**科研助理 / 实习**机会，并计划申请机器人方向的**博士项目**。欢迎从事腿足机器人运动控制、人形机器人与物体交互与软硬件协同设计研究的实验室联系我。
 </div>
 
 ---
@@ -122,30 +106,9 @@ I am actively seeking **Research Assistant / Intern** positions and plan to appl
 
 ---
 
-## <span class="lang-en">Ongoing Works</span><span class="lang-zh">正在进行的工作</span> <span class="lang-en">(Coming Soon)</span><span class="lang-zh">（敬请期待）</span>
+## <span class="lang-en">Ongoing Works</span><span class="lang-zh">正在进行的工作</span>
 
 <div class="exp-grid">
-
-  <a class="exp-card" href="{{ base_path }}/portfolio/humanoid-collaborative-carrying/">
-    <div class="exp-thumb has-image">
-      <video autoplay muted loop playsinline preload="metadata" poster="{{ base_path }}/images/agibotdemo_2robot.jpg" aria-label="Two humanoid robots interacting with a shared object" style="width:100%;height:100%;object-fit:cover;display:block;">
-        <source src="{{ base_path }}/files/agibotdemo_2robot.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="exp-body">
-      <div class="exp-title">
-        <span class="lang-en">Multi-Humanoid Collaborative Carrying</span>
-        <span class="lang-zh">多人形机器人协作搬运</span>
-      </div>
-      <div class="exp-meta">
-        <span class="lang-en">Humanoid object interaction · 2026 – present</span>
-        <span class="lang-zh">人形机器人与物体交互 · 2026 至今</span>
-      </div>
-      <span class="exp-tag ongoing">
-        <span class="lang-en">Ongoing</span><span class="lang-zh">进行中</span>
-      </span>
-    </div>
-  </a>
 
   <a class="exp-card" href="{{ base_path }}/portfolio/codesign-perceptive-locomotion/">
     <div class="exp-thumb has-image" style="background-image:url('{{ base_path }}/images/co-design/closed-loop-cover.png');" data-placeholder=""></div>
@@ -171,24 +134,25 @@ I am actively seeking **Research Assistant / Intern** positions and plan to appl
 
 <div class="exp-grid">
 
-  <a class="exp-card" href="{{ base_path }}/portfolio/humanoid-object-interaction/">
+  <a class="exp-card" href="{{ base_path }}/portfolio/humanoid-collaborative-carrying/">
     <div class="exp-thumb has-image">
-      <video autoplay muted loop playsinline preload="metadata" poster="{{ base_path }}/images/agibotdemo_2robot.jpg" aria-label="Two humanoid robots interacting with a shared object" style="width:100%;height:100%;object-fit:cover;display:block;">
-        <source src="{{ base_path }}/files/agibotdemo_2robot.mp4" type="video/mp4">
+      <video muted autoplay loop playsinline preload="metadata" poster="{{ base_path }}/images/collaborative-carrying.jpg" aria-label="Humanoid teams carrying a table" style="width:100%;height:100%;display:block;">
+        <source src="{{ base_path }}/files/collaborative-carrying.mp4" type="video/mp4">
       </video>
     </div>
     <div class="exp-body">
-      <div class="exp-title">
-        <span class="lang-en">Humanoid Object Interaction</span>
-        <span class="lang-zh">人形机器人与物体交互实习</span>
-      </div>
-      <div class="exp-meta">
-        <span class="lang-en"><strong>AGIbot</strong> internship &middot; starting Jun 15, 2026</span>
-        <span class="lang-zh"><strong>AGIbot 智元机器人</strong>实习 &middot; 2026 年 6 月 15 日开始</span>
-      </div>
-      <span class="exp-tag intern">
-        <span class="lang-en">Internship</span><span class="lang-zh">实习</span>
-      </span>
+      <div class="exp-title"><span class="lang-en">Multi-Humanoid Collaborative Carrying</span><span class="lang-zh">多台人形机器人协作搬运</span></div>
+      <div class="exp-meta"><span class="lang-en">AGIbot · Teams of 2–4 Lingxi X2 robots carry a table</span><span class="lang-zh">智元机器人 · 两至四台灵犀 X2 协作搬运圆桌</span></div>
+      <span class="exp-tag intern"><span class="lang-en">Real-robot demo</span><span class="lang-zh">实机演示</span></span>
+    </div>
+  </a>
+
+  <a class="exp-card" href="{{ base_path }}/portfolio/obstacle-navigation/">
+    <div class="exp-thumb has-image" style="background-image:url('{{ base_path }}/images/obstacle-navigation.svg');"></div>
+    <div class="exp-body">
+      <div class="exp-title"><span class="lang-en">3D Navigation and Obstacle Avoidance</span><span class="lang-zh">基于高程图的三维避障导航</span></div>
+      <div class="exp-meta"><span class="lang-en">AGIbot · High-level planning, mapping, and operator interface design</span><span class="lang-zh">智元机器人 · 高层规划、建图与操作终端设计</span></div>
+      <span class="exp-tag intern"><span class="lang-en">Bilibili demo</span><span class="lang-zh">B 站实机演示</span></span>
     </div>
   </a>
 
@@ -270,16 +234,16 @@ I am actively seeking **Research Assistant / Intern** positions and plan to appl
 
 ---
 
-## <span class="lang-en">Opportunities</span><span class="lang-zh">机会寻求</span>
+## <span class="lang-en">Research &amp; Collaboration</span><span class="lang-zh">研究与合作</span>
 
 <div class="lang-en" markdown="1">
-I am available for **full-time RA / internship** positions (flexible start date, on-site or remote). I am planning to apply for **PhD programs in robotics** (locomotion, co-design, legged systems).
+My goal is to build robots that can navigate unfamiliar terrain and carry loads alongside people. I welcome conversations with researchers and engineering teams working on legged locomotion, humanoid manipulation, and navigation, especially those bringing learned policies to real robots.
 
-Feel free to reach out: **sichiYan@sjtu.edu.cn**
+[sichiYan@sjtu.edu.cn](mailto:sichiYan@sjtu.edu.cn)
 </div>
 
 <div class="lang-zh" markdown="1">
-欢迎提供**全职科研助理 / 实习**机会（入职时间灵活，线上线下均可）。目前正计划申请机器人方向**博士项目**（运动控制、协同设计、腿足系统）。
+我希望机器人能在陌生地形上行走，也能和人一起搬运重物。欢迎研究人员和工程团队联系我，交流运动控制、自主导航和学习策略的实机部署。
 
-联系方式：**sichiYan@sjtu.edu.cn**
+[sichiYan@sjtu.edu.cn](mailto:sichiYan@sjtu.edu.cn)
 </div>
