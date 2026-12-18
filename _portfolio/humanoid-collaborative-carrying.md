@@ -1,6 +1,6 @@
 ---
-title: "Multi-Humanoid Collaborative Carrying"
-title_zh: "多台人形机器人协作搬运"
+title: "S-PACT: Multi-Humanoid Collaborative Carrying"
+title_zh: "S-PACT：多人形机器人协作搬运"
 excerpt: "At AGIbot, I trained a shared policy that lets teams of two, three, or four Lingxi X2 humanoids lift and carry a table together."
 excerpt_zh: "在智元机器人实习期间，我训练了一套共享策略，让两台、三台或四台灵犀 X2 协作抬起并搬运圆桌。"
 collection: portfolio
@@ -8,19 +8,19 @@ permalink: /portfolio/humanoid-collaborative-carrying/
 redirect_from:
   - /portfolio/humanoid-object-interaction/
 header:
-  teaser: collaborative-carrying.jpg
+  teaser: s-pact.jpg
 ---
 
 {% include base_path %}
 
 <p><span class="lang-en">AGIbot · X-Lab · 2026</span><span class="lang-zh">智元机器人 · X-Lab · 2026 年</span></p>
 
-<video width="960" height="540" controls playsinline preload="metadata" poster="{{ base_path }}/images/collaborative-carrying.jpg" aria-label="Lingxi X2 robots carrying a table" style="display:block;width:100%;height:auto;border-radius:8px;">
-  <source src="{{ base_path }}/files/collaborative-carrying.mp4" type="video/mp4">
-  <a href="{{ base_path }}/files/collaborative-carrying.mp4">MP4</a>
+<video width="960" height="540" controls playsinline preload="metadata" poster="{{ base_path }}/images/s-pact.jpg" aria-label="Lingxi X2 robots carrying a table" style="display:block;width:100%;height:auto;border-radius:8px;">
+  <source src="{{ base_path }}/files/S-PACT.mp4" type="video/mp4">
+  <a href="{{ base_path }}/files/S-PACT.mp4">MP4</a>
 </video>
 
-<p><span class="lang-en">Three robots at 0:00 · Four at 0:11 · Two at 0:20</span><span class="lang-zh">00:00 三机搬运　00:11 四机搬运　00:20 双机搬运</span></p>
+<p><span class="lang-en">S-PACT paper video · 5 min · Two, three and four robots</span><span class="lang-zh">S-PACT 论文视频 · 5 分钟 · 双机、三机和四机搬运</span></p>
 
 <div class="lang-en" markdown="1">
 Each Lingxi X2 runs the same Transformer policy. The robots approach the table from different directions, take their places around the edge, lift it together, and carry it to the target.
