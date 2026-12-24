@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:05.967
+Teams of two, three and four humanoids carry a table with the same policy.
+
+2
+00:00:07.333 --> 00:00:12.300
+Each carrier blends three commands for base motion, transport and lowering.
+
+3
+00:00:13.200 --> 00:00:20.967
+We penalize excessive approach speed and reward forearm support with the wrists level and spaced apart beneath the rim.
+
+4
+00:00:21.367 --> 00:00:29.900
+We count each new advance toward the goal once. It earns more credit when the lowest edge rises farther above its resting height.
+
+5
+00:00:30.400 --> 00:00:37.833
+Near the goal, we reward wrist lowering. Pulling the arms back earns credit only while the table is stable.
+
+6
+00:00:38.600 --> 00:00:44.600
+In simulation, MOCT completed forty-seven of forty-eight deliveries.
+
+7
+00:00:45.367 --> 00:00:49.867
+On hardware, one robot steps forward as the other backs up.
+
+8
+00:00:50.567 --> 00:00:56.100
+With three carriers, seven of nine teams settled the table and finished standing steady.
+
+9
+00:00:57.233 --> 00:01:03.900
+All eight four-robot teams lifted the table. Six settled it with every carrier standing steady.
+
+10
+00:01:04.700 --> 00:01:09.900
+Across both sessions, thirteen of seventeen runs met both criteria.
+
+11
+00:01:10.100 --> 00:01:13.600
+Next, we plan to track the rim and teammates on board.

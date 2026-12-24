@@ -55,7 +55,7 @@ redirect_from:
 
 **Motion Intelligence Intern, X-Lab** — [AGIbot 智元机器人](https://www.agibot.com/) (Jun 2026 – present)
 
-* [**Lingxi X2 multi-humanoid collaborative loco-manipulation**]({{ base_path }}/portfolio/humanoid-collaborative-carrying/) — Trained a Transformer policy with PPO and deployed it on teams of two, three, and four humanoids to carry a table. Independently built the MuJoCo Lab pipeline from initial research through hardware deployment, designed simulation rewards, and completed sim-to-sim and motion-capture-based sim-to-real transfer.
+* [**MOCT · Lingxi X2 multi-humanoid collaborative loco-manipulation**]({{ base_path }}/portfolio/humanoid-collaborative-carrying/) — Trained a Transformer policy with PPO and deployed it on teams of two, three, and four humanoids to carry a table. Independently built the MuJoCo Lab pipeline from initial research through hardware deployment, designed simulation rewards, and completed sim-to-sim and motion-capture-based sim-to-real transfer.
 * **Curriculum learning for custom motions with BeyondMimic** — Improved tracking of demanding motions such as push-ups using curriculum learning instead of directly accelerating the reference clip. Augmented a single push-up sequence to train a policy that supports variable speeds and repetition counts within the trained range.
 * [**3D navigation and obstacle avoidance**]({{ base_path }}/portfolio/obstacle-navigation/) — Designed the high-level planner and operator interface. Built offline 3D maps from LiDAR scans and used the elevation map and estimated robot pose to supply real-time goals to the low-level obstacle traversal policy. [Bilibili demo](https://www.bilibili.com/video/BV1BjyAzNEfU/)
 
@@ -124,7 +124,7 @@ redirect_from:
 
 **X-Lab 运动智能实习生** — [AGIbot 智元机器人](https://www.agibot.com/)（2026 年 6 月至今）
 
-* [**灵犀 X2 多人形机器人协作移动操作**]({{ base_path }}/portfolio/humanoid-collaborative-carrying/) — 采用 PPO 训练多人形机器人共享的 Transformer 策略，让两台、三台或四台机器人自主编队并协作搬运圆桌。独立完成从前期调研到真机部署的工作，搭建 MuJoCo Lab 仿真管线，设计奖励函数，完成 sim-to-sim 迁移，并借助动捕系统实现 sim-to-real。
+* [**MOCT · 灵犀 X2 多人形机器人协作移动操作**]({{ base_path }}/portfolio/humanoid-collaborative-carrying/) — 采用 PPO 训练多人形机器人共享的 Transformer 策略，让两台、三台或四台机器人自主编队并协作搬运圆桌。独立完成从前期调研到真机部署的工作，搭建 MuJoCo Lab 仿真管线，设计奖励函数，完成 sim-to-sim 迁移，并借助动捕系统实现 sim-to-real。
 * **基于 BeyondMimic 的课程学习与自定义动作编排** — 针对直接跟踪加速参考动作时俯卧撑下探不足的问题，对一段俯卧撑数据进行增强，并用课程学习训练策略。机器人可在训练覆盖的范围内按指定速度和次数完成俯卧撑。
 * [**基于高程图的三维避障导航**]({{ base_path }}/portfolio/obstacle-navigation/) — 负责高层规划、建图和操作终端设计。使用外置激光雷达离线建图，结合高程图和实时位姿，为底层越障策略更新导航目标。[B 站实机演示](https://www.bilibili.com/video/BV1BjyAzNEfU/)
 

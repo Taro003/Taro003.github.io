@@ -136,14 +136,14 @@ I study how legged robots can move over uneven terrain and how humanoids can car
 
   <a class="exp-card" href="{{ base_path }}/portfolio/humanoid-collaborative-carrying/">
     <div class="exp-thumb has-image">
-      <video muted autoplay loop playsinline preload="metadata" poster="{{ base_path }}/images/s-pact.jpg" aria-label="Humanoid teams carrying a table" style="width:100%;height:100%;display:block;">
-        <source src="{{ base_path }}/files/s-pact-preview.mp4" type="video/mp4">
+      <video muted autoplay loop playsinline preload="metadata" poster="{{ base_path }}/images/moct/Camera_Ready.jpg" aria-label="Humanoid teams carrying a table" style="width:100%;height:100%;display:block;">
+        <source src="{{ base_path }}/files/moct/preview.mp4" type="video/mp4">
       </video>
     </div>
     <div class="exp-body">
-      <div class="exp-title"><span class="lang-en">S-PACT: Multi-Humanoid Collaborative Carrying</span><span class="lang-zh">S-PACT：多人形机器人协作搬运</span></div>
+      <div class="exp-title"><span class="lang-en">MOCT: Cooperative Transport with Multiple Humanoids</span><span class="lang-zh">MOCT：多人形机器人协作搬运</span></div>
       <div class="exp-meta"><span class="lang-en">AGIbot · Teams of 2–4 Lingxi X2 robots carry a table</span><span class="lang-zh">智元机器人 · 两至四台灵犀 X2 协作搬运圆桌</span></div>
-      <span class="exp-tag intern"><span class="lang-en">Paper video · 5 min</span><span class="lang-zh">论文视频 · 5 分钟</span></span>
+      <span class="exp-tag intern"><span class="lang-en">Overview · 75 s</span><span class="lang-zh">项目概览 · 75 秒</span></span>
     </div>
   </a>
 

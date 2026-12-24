@@ -1,0 +1,11 @@
+<figure style="margin:1.5em 0;">
+  <video controls playsinline preload="none" width="960" height="540" poster="{{ base_path }}/images/moct/{{ include.clip }}.jpg" aria-label="{{ include.en }}" style="display:block;width:100%;height:auto;border-radius:8px;">
+    <source src="{{ base_path }}/files/moct/MOCT_{{ include.clip }}.mp4" type="video/mp4">
+    {% unless include.clip == "Hardware_Side_by_Side" %}
+    <track kind="subtitles" srclang="zh" label="中文" src="{{ base_path }}/files/moct/MOCT_{{ include.clip }}.zh.vtt">
+    <track kind="subtitles" srclang="en" label="English" src="{{ base_path }}/files/moct/MOCT_{{ include.clip }}.en.vtt">
+    {% endunless %}
+    <a href="{{ base_path }}/files/moct/MOCT_{{ include.clip }}.mp4">MP4</a>
+  </video>
+  <figcaption><span class="lang-en">{{ include.en }}</span><span class="lang-zh">{{ include.zh }}</span></figcaption>
+</figure>

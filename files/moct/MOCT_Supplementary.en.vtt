@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.567 --> 00:00:06.600
+MOCT is a shared policy for teams of two, three and four humanoids.
+
+2
+00:00:07.200 --> 00:00:12.033
+One robot may reach under the rim while another takes its last approach step.
+
+3
+00:00:12.033 --> 00:00:15.967
+A step that steadies one carrier can destabilize another.
+
+4
+00:00:16.300 --> 00:00:21.967
+Each robot represents the rim, the goal and its partners relative to its own heading.
+
+5
+00:00:21.967 --> 00:00:28.967
+The policy first combines body, load and goal information, then attends to the other carriers.
+
+6
+00:00:29.300 --> 00:00:33.967
+Each carrier blends commands for base motion, transport and lowering.
+
+7
+00:00:33.967 --> 00:00:40.433
+Transport gains weight near the rim. Near the goal, its weight falls before lowering begins.
+
+8
+00:00:40.700 --> 00:00:48.367
+As the robot approaches the rim, its target speed decreases. We penalize excess speed and track the recent peak.
+
+9
+00:00:48.367 --> 00:00:52.167
+The target for each wrist is three centimeters below the rim.
+
+10
+00:00:52.167 --> 00:00:59.467
+The support reward favors level wrists, forty to sixty centimeters apart, with the forearms beneath the rim.
+
+11
+00:00:59.733 --> 00:01:02.900
+After lift, the walking target shifts to the goal.
+
+12
+00:01:02.900 --> 00:01:09.800
+With all elbows near the rim, the team earns credit for progress and table velocity toward the goal.
+
+13
+00:01:09.800 --> 00:01:14.467
+We penalize stalls when the table barely rises or advances.
+
+14
+00:01:14.700 --> 00:01:18.000
+At lift, we record the table’s distance to the goal.
+
+15
+00:01:18.000 --> 00:01:25.467
+The dashed line tracks the closest distance reached so far. Retracing the same ground earns no new progress.
+
+16
+00:01:25.467 --> 00:01:33.467
+For each new advance, the height factor increases as the lowest edge rises from one and a half to seven and a half centimeters.
+
+17
+00:01:33.700 --> 00:01:38.000
+Within three centimeters of the goal, a shared cue initiates lowering.
+
+18
+00:01:38.000 --> 00:01:42.067
+Walking progress gives way to a reward for lowering each wrist.
+
+19
+00:01:42.067 --> 00:01:47.667
+The robots earn credit for pulling back their arms only while the table is stable near the goal.
+
+20
+00:01:47.667 --> 00:01:54.467
+For the placement bonus, the table must stay stable for half a second, ten centimeters or less from the goal.
+
+21
+00:01:54.833 --> 00:02:00.067
+Near the table, we give more weight to a motion prior that masks arm movements.
+
+22
+00:02:00.067 --> 00:02:03.933
+During training, we vary the load, friction and delays.
+
+23
+00:02:04.200 --> 00:02:07.733
+We evaluate sixteen goal directions for each team size.
+
+24
+00:02:07.733 --> 00:02:12.567
+A team can lift without advancing, or arrive without releasing the table.
+
+25
+00:02:12.567 --> 00:02:18.967
+Completion requires release after floor support, another placement dwell and five seconds clear.
+
+26
+00:02:19.200 --> 00:02:26.100
+Across all three team sizes, MOCT completed forty-seven of forty-eight deliveries.
+
+27
+00:02:26.100 --> 00:02:28.567
+Heave-Ho completed one on its own.
+
+28
+00:02:28.567 --> 00:02:35.967
+Adding FoundationWalk for release and retreat raised that count to twenty-three, with the same number of arrivals.
+
+29
+00:02:36.200 --> 00:02:39.633
+We weight foot speed by the normal force during stance.
+
+30
+00:02:39.633 --> 00:02:46.933
+With three carriers, median slip fell from 23.9 centimeters per second to 3.0.
+
+31
+00:02:46.933 --> 00:02:52.967
+Table tilt and torso roll rate were also lower in all forty-eight matched pairs.
+
+32
+00:02:53.200 --> 00:02:58.700
+At set-down, we compared thirty-six pairs of runs with and without arm smoothing.
+
+33
+00:02:58.700 --> 00:03:02.467
+Peak force fell in fourteen pairs but rose in nineteen.
+
+34
+00:03:02.467 --> 00:03:07.967
+Peak force correlated more strongly with descent speed than with command smoothness.
+
+35
+00:03:08.867 --> 00:03:16.233
+On hardware, two humanoids lift and carry the table together. One walks forward while the other backs up.
+
+36
+00:03:16.433 --> 00:03:23.433
+Each robot combines optical heading with inertial measurements of tilt and angular velocity.
+
+37
+00:03:23.633 --> 00:03:26.267
+The policy runs at fifty hertz.
+
+38
+00:03:27.267 --> 00:03:34.467
+In the three-robot session, nine runs had valid tracking and overlapping control by all three carriers.
+
+39
+00:03:34.467 --> 00:03:39.767
+All nine teams lifted the table. Eight set it down stably near the goal.
+
+40
+00:03:39.767 --> 00:03:46.600
+For settling, we require stable arrival and a return to within four centimeters of the resting height.
+
+41
+00:03:46.600 --> 00:03:51.067
+Seven runs also ended with all three robots standing steady.
+
+42
+00:03:52.000 --> 00:03:58.633
+The four-robot team used the same policy. All eight scored runs met the lift criterion.
+
+43
+00:03:58.833 --> 00:04:06.133
+We checked the height, tilt, displacement and speed of each robot’s pelvis over the final two seconds.
+
+44
+00:04:06.333 --> 00:04:12.300
+All eight runs passed the standing test, and six also met the settling criterion.
+
+45
+00:04:13.567 --> 00:04:17.767
+We scored seventeen of the twenty-six recorded intervals.
+
+46
+00:04:17.767 --> 00:04:24.100
+All seventeen lifted. Fourteen settled the table, and thirteen met both criteria.
+
+47
+00:04:24.100 --> 00:04:27.367
+Only simulation required full release.
+
+48
+00:04:27.800 --> 00:04:34.567
+We reconstructed each starting layout in simulation. In every pair, the real table tilted more.
+
+49
+00:04:34.567 --> 00:04:39.367
+For each run, we measured the fifth percentile of the lowest edge’s rise.
+
+50
+00:04:39.367 --> 00:04:45.067
+Across layouts, the median loss on hardware was 6.24 centimeters.
+
+51
+00:04:45.567 --> 00:04:51.667
+We plan to coordinate the arms and legs to slow the table before it touches the floor.
+
+52
+00:04:51.667 --> 00:04:58.867
+We also plan to combine onboard mapping and localization with local tracking of the rim and teammates.
